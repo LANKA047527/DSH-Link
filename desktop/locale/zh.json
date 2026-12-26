@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "手机屏幕",
+    "description": "在 DSH 右侧栏查看通过 USB 连接并开启 USB 调试的 Android 手机屏幕。",
+    "detail": "docs/DETAIL.md"
+  }
+}

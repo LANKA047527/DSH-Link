@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Phone Screen",
+    "description": "View the screen of a USB-connected Android phone with USB debugging enabled in the DSH right sidebar.",
+    "detail": "docs/DETAIL.md"
+  }
+}
